@@ -6,4 +6,28 @@ metadata:
 spec: 
   nodes: 
     ### START CONF HERE
+    # The first routing node
+    root:
+      routerType: Switch
+      steps:
+        - nodeName: lgbmEnsemble
+          condition: "[@this].#(modelType==\"lgbm\")"
+        - nodeName: xgbEnsemble
+          condition: "[@this].#(modelType==\"xgb\")"
+    # The second routing node
+    lgbmEnsemble:
+      routerType: Ensemble
+      steps:
+        - serviceName: bike-lgbm-1
+          name: model-a
+        - serviceName: bike-lgbm-2
+          name: model-b
+    # The third routing node
+    xgbEnsemble:
+      routerType: Ensemble
+      steps:
+        - serviceName: bike-xgb-1
+          name: model-a
+        - serviceName: bike-xgb-2
+          name: model-b
     ### END CONF HERE

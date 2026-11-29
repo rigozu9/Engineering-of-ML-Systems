@@ -6,4 +6,11 @@ metadata:
 spec: 
   nodes: 
     ### START CONF HERE
+    root:
+      routerType: Ensemble
+      steps:
+        - serviceName: bike-lgbm-1
+          name: model-a
+        - serviceName: bike-lgbm-2
+          name: model-b
     ### END CONF HERE
