@@ -7,4 +7,10 @@ spec:
   predictor:
     serviceAccountName: kserve-sa
     ### START CONF HERE
+    canaryTrafficPercent: 30
+    model:
+      modelFormat:
+        name: mlflow
+      protocolVersion: v2
+      storageUri: s3://mlflow/10/9861c46a5f1b4413812a1aadfac46b6b/artifacts/lgbm-bike
     ### END CONF HERE
