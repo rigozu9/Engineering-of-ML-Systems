@@ -34,3 +34,7 @@ feature_store/
 *.sqlite3-journal
 *.sqlite3-wal
 *.sqlite3-shm
+
+# Generated evaluation reports
+/Week 1/1_training_and_evaluation/evaluation_result.html
+/Week 1/1_training_and_evaluation/test-result.html
