@@ -99,10 +99,10 @@ deploymentSpec:
           \ ..., 'colsample_bytree': ..., 'num_leaves': ..., 'random_state': <random_seed>},\
           \ best_mae=...)  \n    \"\"\"\n    import optuna\n    from lightgbm import\
           \ LGBMRegressor\n    from sklearn.metrics import mean_absolute_error\n \
-          \   from collections import namedtuple\n\n    ### START CODE HERE\n    #\
-          \ 1. Read the feature and target datasets \n    train_x = pd.read_csv(train_x_csv.path)\n\
-          \    train_y = pd.read_csv(train_y_csv.path)[\"count\"]\n\n    test_x =\
-          \ pd.read_csv(test_x_csv.path)\n    test_y = pd.read_csv(test_y_csv.path)[\"\
+          \   from collections import namedtuple\n    import pandas as pd\n\n    ###\
+          \ START CODE HERE\n    # 1. Read the feature and target datasets \n    train_x\
+          \ = pd.read_csv(train_x_csv.path)\n    train_y = pd.read_csv(train_y_csv.path)[\"\
+          count\"]\n\n    test_x = pd.read_csv(test_x_csv.path)\n    test_y = pd.read_csv(test_y_csv.path)[\"\
           count\"]\n    # 2. Define the objective function\n    def objective(trial):\n\
           \        params = {\n            \"learning_rate\": trial.suggest_float(\"\
           learning_rate\", 0.001, 0.1, log=True),\n            \"colsample_bytree\"\
