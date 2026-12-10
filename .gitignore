@@ -38,3 +38,5 @@ feature_store/
 # Generated evaluation reports
 /Week 1/1_training_and_evaluation/evaluation_result.html
 /Week 1/1_training_and_evaluation/test-result.html
+/Week 6/6_monitoring/week6_tutorials/tutorials/bike_report.html
+/Week 6/6_monitoring/week6_tutorials/tutorials/bike_test.html

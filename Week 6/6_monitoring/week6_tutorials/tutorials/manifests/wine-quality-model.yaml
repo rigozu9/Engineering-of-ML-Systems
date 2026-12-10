@@ -11,4 +11,4 @@ spec:
     model:
       modelFormat: 
         name: sklearn
-      storageUri: s3://mlflow/49/bb610e857a3342bdbf87cd4dee4843c8/artifacts/wine-quality # change to the S3 URI of your model artifact
+      storageUri: s3://mlflow/12/f808cb4dffba416bbd4d09c85728be9a/artifacts/wine-quality
