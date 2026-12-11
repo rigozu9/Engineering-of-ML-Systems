@@ -40,3 +40,7 @@ feature_store/
 /Week 1/1_training_and_evaluation/test-result.html
 /Week 6/6_monitoring/week6_tutorials/tutorials/bike_report.html
 /Week 6/6_monitoring/week6_tutorials/tutorials/bike_test.html
+
+# Week 6 - Generated quarterly feature store data
+/Week 6/6_monitoring/feature_store_quarterly/20*_X.parquet
+/Week 6/6_monitoring/feature_store_quarterly/20*_y.csv
