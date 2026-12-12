@@ -1,13 +1,13 @@
 {
-  "id": "0f75572a-bc5d-462f-a167-b67b8b8192f4",
-  "name": "house-price-model-monitoring2",
+  "id": "69fd760b-f8dd-4811-ac77-ca8dabe8df4c",
+  "name": "house-price-model-monitoring",
   "description": null,
   "dashboard": {
-    "name": "house-price-model-monitoring2",
+    "name": "house-price-model-monitoring",
     "panels": [
       {
         "type": "evidently.ui.dashboards.test_suites.DashboardPanelTestSuiteCounter",
-        "id": "9a79236d-5c23-4388-940b-477a6fb873a4",
+        "id": "8f515403-29cd-4b25-a42d-c86f9b531e75",
         "title": "MAE",
         "filter": {
           "metadata_values": {},
@@ -23,7 +23,7 @@
       },
       {
         "type": "evidently.ui.dashboards.reports.DashboardPanelPlot",
-        "id": "2d213f52-bc27-497d-a8f3-3f970923a4c6",
+        "id": "1fb70cd2-876d-4ba6-b47f-8e7da8652391",
         "title": "MAE",
         "filter": {
           "metadata_values": {},
